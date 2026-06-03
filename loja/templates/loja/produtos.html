@@ -1,0 +1,24 @@
+{% extends 'loja/base.html' %}
+
+{% block title %} Produtos | Loja {% endblock %}
+
+{% block content %}
+
+<h1>Produtos Disponivis</h1>
+
+<p>Nesta página serão exibidos os produtos cadastrados em nossa loja</p>
+
+{% if not produtos %}
+<p>Nenhum produto disponível no momento.</p>
+{% endif %}
+
+<section class="produtos-grid">
+    {% for produto in produtos %}
+    <article class="card">
+        <h2>{{ produto.nome }}</h2>
+        <p>{{ produto.descricao }}</p>
+        <p class="preco">R$ {{ produto.preco|floatformat:2 }}</p>
+    </article>
+    {% endfor %}
+</section>
+{% endblock %}

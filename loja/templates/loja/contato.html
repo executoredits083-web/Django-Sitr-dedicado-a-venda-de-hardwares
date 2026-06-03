@@ -1,0 +1,20 @@
+{% extends 'loja/base.html' %}
+
+{% block title %} Contato | Loja {% endblock %}
+
+{% block content %}
+<h1>Contato</h1>
+
+<form method="post" action="">
+  {% csrf_token %}
+  <label>Nome:<br><input type="text" name="nome" value="{{ nome_cookie }}"></label><br>
+  <label>Email:<br><input type="email" name="email"></label><br>
+  <label>Mensagem:<br><textarea name="mensagem"></textarea></label><br>
+  <button type="submit">Enviar</button>
+</form>
+
+{% if submitted %}
+<script>alert('Mensagem registrada. Obrigado!');</script>
+{% endif %}
+
+{% endblock %}

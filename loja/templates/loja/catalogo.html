@@ -1,0 +1,26 @@
+{% extends 'loja/base.html' %}
+
+{% block title %} Catálogo | Loja {% endblock %}
+
+{% block content %}
+<h1>Catálogo</h1>
+
+{% for categoria in categorias %}
+  <section class="categoria">
+    <h2>{{ categoria.nome }}</h2>
+    {% if categoria.descricao %}<p>{{ categoria.descricao }}</p>{% endif %}
+    <ul>
+      {% for produto in categoria.produto_set.all %}
+        {% if produto.disponivel %}
+        <li>{{ produto.nome }} — R$ {{ produto.preco|floatformat:2 }}</li>
+        {% endif %}
+      {% empty %}
+        <li>Nenhum produto nesta categoria.</li>
+      {% endfor %}
+    </ul>
+  </section>
+{% empty %}
+  <p>Sem categorias cadastradas.</p>
+{% endfor %}
+
+{% endblock %}

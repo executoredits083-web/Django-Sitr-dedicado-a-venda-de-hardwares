@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://getbootstrap.com/docs/5.3/assets/css/docs.css" rel="stylesheet">
+  <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <link rel="stylesheet" href="css/modificador.css">
+  <title>Document</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+
+      /* imagem de fundo */
+      background-image: url("imagem/fundo.png");
+
+      /* ajusta a imagem na tela */
+      background-size: cover;
+
+      /* centraliza */
+      background-position: center;
+
+      /* evita repetição */
+      background-repeat: no-repeat;
+
+      /* fixa a imagem ao rolar */
+      background-attachment: fixed;
+
+      font-family: Arial, sans-serif;
+      color: black;
+    }
+
+    .conteudo {
+      padding: 50px;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 60px;
+      color: white;
+      font-family: Georgia, 'Times New Roman', Times, serif;
+      text-align: center;
+
+      text-shadow:
+        0 0 10px black,
+        0 0 20px gray,
+        0 0 40px lightgray;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+  </header>
+  <nav class="navbar fixed-top bg-body-tertiary">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="index.html">Inicio</a>
+      <nav>
+        <a href="index.html">
+          <img src="imagem/ChatGPT Image 27 de abr. de 2026, 19_06_31.png" width="100px">
+        </a>
+      </nav>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="Jogos(Dataset).html">Jogos</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Formularios</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+    <main>
+      <div class="conteudo">
+      </div>
+      <h1>APROVEITE CADA MINUTO</h1>
+      <img src="imagem/ChatGPT Image 20 de mai. de 2026, 19_38_30.png" width="700px">
+      <img src="imagem/Copilot_20260601_205630.png">
+      <table class="table table-striped">
+
+        <tr>
+          <th>Jogo</th>
+          <th>Plataforma</th>
+        </tr>
+
+        <!-- LINHA COM LINK -->
+        <tr onclick="window.location='https://jogostorrent.io/download/grand-theft-auto-v-gta-5-legacy/'">
+          <td>GTA V</td>
+          <td>PC</td>
+        </tr>
+
+        <tr onclick="window.location='https://jogostorrent.io/download/grand-theft-auto-v-gta-5-legacy/'">
+          <td>God of War</td>
+          <td>PC</td>
+        </tr>
+
+        <tr onclick="window.location='https://www.xbox.com/'">
+          <td>Forza Horizon 5</td>
+          <td>PC</td>
+        </tr>
+
+        <tr onclick="window.location='https://jogostorrent.io/download/grand-theft-auto-v-gta-5-legacy/'">
+          <td>GTA V</td>
+          <td>PC</td>
+        </tr>
+
+        <tr onclick="window.location='https://jogostorrent.io/download/grand-theft-auto-v-gta-5-legacy/'">
+          <td>God of War</td>
+          <td>PC</td>
+        </tr>
+
+        <tr onclick="window.location='https://www.xbox.com/'">
+          <td>Forza Horizon 5</td>
+          <td>PC</td>
+        </tr>
+
+      </table>
+    </main>
+
+    <script>
+
+      const linhas = document.querySelectorAll("#tabelaJogos tr");
+
+      linhas.forEach((linha, index) => {
+
+        // evita selecionar o cabeçalho
+        if (index !== 0) {
+
+          linha.addEventListener("click", () => {
+
+            linha.classList.toggle("selecionado");
+
+          });
+
+        }
+
+      });
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"></script>
+      <footer class="d-flex flex-wrap justify-content-between align-items-center py-3 my-4 border-top" >
+        <div class="col-md-4 d-flex align-items-center"> <a href="/"
+            class="mb-3 me-2 mb-md-0 text-body-secondary text-decoration-none lh-1" aria-label="Bootstrap"> <svg class="bi"
+              width="30" height="24" aria-hidden="true">
+              <use xlink:href="#bootstrap"></use>
+            </svg> </a> <span class="mb-3 mb-md-0 text-body-secondary">© 2025 Company, Inc</span> </div>
+        <ul class="nav col-md-4 justify-content-end list-unstyled d-flex">
+          <li class="ms-3"><a class="text-body-secondary" href="https://x.com/" aria-label="Instagram"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-twitter-x" viewBox="0 0 16 16">
+            <path d="M12.6.75h2.454l-5.36 6.142L16 15.25h-4.937l-3.867-5.07-4.425 5.07H.316l5.733-6.57L0 .75h5.063l3.495 4.633L12.601.75Zm-.86 13.028h1.36L4.323 2.145H2.865z"/>
+          </svg></a></li>
+          <li class="ms-3"><a class="text-body-secondary" href="https://www.youtube.com/" aria-label="Facebook"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-youtube" viewBox="0 0 16 16">
+            <path d="M8.051 1.999h.089c.822.003 4.987.033 6.11.335a2.01 2.01 0 0 1 1.415 1.42c.101.38.172.883.22 1.402l.01.104.022.26.008.104c.065.914.073 1.77.074 1.957v.075c-.001.194-.01 1.108-.082 2.06l-.008.105-.009.104c-.05.572-.124 1.14-.235 1.558a2.01 2.01 0 0 1-1.415 1.42c-1.16.312-5.569.334-6.18.335h-.142c-.309 0-1.587-.006-2.927-.052l-.17-.006-.087-.004-.171-.007-.171-.007c-1.11-.049-2.167-.128-2.654-.26a2.01 2.01 0 0 1-1.415-1.419c-.111-.417-.185-.986-.235-1.558L.09 9.82l-.008-.104A31 31 0 0 1 0 7.68v-.123c.002-.215.01-.958.064-1.778l.007-.103.003-.052.008-.104.022-.26.01-.104c.048-.519.119-1.023.22-1.402a2.01 2.01 0 0 1 1.415-1.42c.487-.13 1.544-.21 2.654-.26l.17-.007.172-.006.086-.003.171-.007A100 100 0 0 1 7.858 2zM6.4 5.209v4.818l4.157-2.408z"/>
+          </svg></a></li>
+        </ul>
+      </footer>
+</body>
+
+</html>

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    <title>{% block title %} Loja {% endblock %}</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="{% url 'inicio' %}">Home</a> |
+            <a href="{% url 'sobre' %}">Sobre</a> |
+            <a href="{% url 'catalogo' %}">Catálogo</a> |
+            <a href="{% url 'contato' %}">Contato</a> |
+            <a href="{% url 'produtos' %}">Produtos</a>
+        </nav>
+    </header>
+
+    {% block content %}
+    {% endblock %}
+</body>
+</html>
